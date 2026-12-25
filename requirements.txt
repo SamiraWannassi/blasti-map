@@ -1,5 +1,8 @@
-streamlit
-folium
-streamlit-folium
-streamlit-js-eval
-requests
+import folium
+import streamlit as st
+from streamlit_folium import st_folium
+
+st.title("Blasti")
+
+m = folium.Map(location=[36.8065, 10.1815], zoom_start=12)
+st_folium(m, height=450, returned_objects=[])
